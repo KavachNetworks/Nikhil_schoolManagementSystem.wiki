@@ -1,18 +1,18 @@
 Welcome to the Nikhil_schoolManagementSystem wiki!
 
-# School Management System
+School Management System
 
 ### Existing Feature
 
-# Student Information
-# Teacher Information
-# Parent Access
-# Attendance
-# Grade-Book
-# Home-Work
+* Student Information
+* Teacher Information
+* Parent Access
+* Attendance
+* Grade-Book
+* Home-Work
 
 ### New Features
 
-# Fee Tracking and Online Payment
-# Email text and voice scheduling
-# Fund Raising
+* Fee Tracking and Online Payment
+* Email text and voice scheduling
+* Fund Raising
